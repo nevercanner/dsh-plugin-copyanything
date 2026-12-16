@@ -1,0 +1,6 @@
+# copyanything — DSH bundle patch.
+# Mounts the copyanything host plugin into a DSH profile.
+- insert:
+    - id: copyanything
+      name: 'dsh-plugin-copyanything'
+      config: {}

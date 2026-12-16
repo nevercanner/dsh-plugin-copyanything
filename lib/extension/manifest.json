@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "CopyAnything",
+  "version": "0.1.0",
+  "description": "在任意网页复制文字：解除网页的选择/复制限制，图片、Canvas 等像素内容用本地 OCR 识别后复制。",
+  "permissions": ["scripting", "storage", "tabs", "clipboardWrite"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "CopyAnything",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["page-guard.js"],
+      "run_at": "document_start",
+      "all_frames": true,
+      "match_about_blank": true,
+      "world": "MAIN"
+    },
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_end",
+      "all_frames": true
+    }
+  ]
+}

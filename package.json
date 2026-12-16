@@ -1,0 +1,38 @@
+{
+  "name": "dsh-plugin-copyanything",
+  "version": "0.1.0",
+  "description": "CopyAnything for DeepSeek Harness: copy text from anything on screen — screenshot + Windows OCR fallback plus a browser extension that lifts copy/selection restrictions on any page.",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "copy",
+    "ocr",
+    "clipboard",
+    "screen-capture"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "main": "./lib/index.js",
+  "files": [
+    "lib",
+    "README.md",
+    "cordis.patch.yml"
+  ],
+  "scripts": {
+    "test": "node --test \"test/*.test.mjs\"",
+    "start": "node bin/ocr-server.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-tools": ">=0.1.0-rc <2",
+    "cordis": ">=4.0.0-rc <5"
+  }
+}
