@@ -1,6 +1,6 @@
 {
   "name": "dsh-plugin-copyanything",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "CopyAnything for DeepSeek Harness: copy text from anything on screen — screenshot + Windows OCR fallback plus a browser extension that lifts copy/selection restrictions on any page.",
   "keywords": [
     "dsh",

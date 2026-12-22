@@ -18,6 +18,13 @@
 - 单独的屏幕／原生应用内容：在当前对话里用 `copyanything_copy_screen`，可把 `mode` 设为 `"window"`、`"region"` 或 `"screen"`；只要 OCR 返回的文字要放进剪贴板，再复制工具结果或使用脚本。浏览器外弹窗不能读取键盘／选区消息，届时 OCR 是绕开应用限制的办法。
 - 确认 OCR 服务在线：`GET http://127.0.0.1:17991/health`。健康检查返回 `ok: true` 只说明 OCR 引擎和扩展能启动，并不保证每张图都能准确识别。
 
+## 安装与下载
+
+- 源码安装：`git clone https://github.com/nevercanner/dsh-plugin-copyanything.git && cd dsh-plugin-copyanything && npm install`。
+- 打包产物（已随 tag 提交在仓库里，可直接下载）：
+  `https://raw.githubusercontent.com/nevercanner/dsh-plugin-copyanything/v0.1.1/dist/dsh-plugin-copyanything-0.1.1.tgz`
+- 宿主插件挂载：把本目录以本地链接方式挂进 DSH 插件 profile（同其他本地 DSH 插件）。
+
 ## 安装扩展
 
 1. 打开 `chrome://extensions`（Chrome）或 `edge://extensions`（Edge），开启“开发者模式”。
